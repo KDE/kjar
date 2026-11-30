@@ -1,16 +1,19 @@
 [Desktop Entry]
 Name=Java Archive Runner
 Name[ca]=Executor d'arxius Java
+Name[ka]=Java-ის არქივის გამშვები
 Name[nl]=Java-archiefuitvoerder
 Name[pt_BR]=Executador de Arquivos Java
 Name[uk]=Засіб запуску архівів Java
 GenericName=JAR Runner
 GenericName[ca]=Executor de JAR
+GenericName[ka]=JAR ფაილების გამშვები
 GenericName[nl]=JAR-uitvoerder
 GenericName[pt_BR]=Executor de JAR
 GenericName[uk]=Засіб запуску JAR
 Comment=Run Java archives using a bundled OpenJDK
 Comment[ca]=Executa arxius Java usant un OpenJDK empaquetat
+Comment[ka]=გაუშვით Java-ის არქივები თან მოყოლილი OpenJDK-ით
 Comment[nl]=Voer Java archives uit met een gebundelde OpenJDK
 Comment[pt_BR]=Executa arquivos Java usando um OpenJDK integrado
 Comment[uk]=Запуск архівів Java за допомогою вбудованого OpenJDK
@@ -22,6 +25,7 @@ MimeType=application/java-archive;application/x-java-archive;
 Categories=Development;Utility;
 Keywords=Java;JAR;JDK;JVM;OpenJDK;
 Keywords[ca]=Java;JAR;JDK;JVM;OpenJDK;
+Keywords[ka]=Java;JAR;JDK;JVM;OpenJDK;
 Keywords[nl]=Java;JAR;JDK;JVM;OpenJDK;
 Keywords[pt_BR]=Java;JAR;JDK;JVM;OpenJDK;
 Keywords[uk]=Java;JAR;JDK;JVM;OpenJDK;джава;джар;джівеем;
