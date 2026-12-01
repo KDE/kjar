@@ -1,0 +1,217 @@
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the kjar package.
+#
+# SPDX-FileCopyrightText: 2026 Emir SARI <emir_sari@icloud.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kjar\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-28 01:12+0000\n"
+"PO-Revision-Date: 2026-11-30 21:19+0300\n"
+"Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
+"Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Lokalize 26.08.2\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Emir SARI"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "emir_sari@icloud.com"
+
+#: src/kjarapp.cpp:48
+#, kde-format
+msgid "%1 does not exist or cannot be accessed."
+msgstr "%1 yok veya erişilemiyor."
+
+#: src/kjarapp.cpp:54 src/main.cpp:338
+#, kde-format
+msgid "Failed to launch %1."
+msgstr "%1 başlatılamadı."
+
+#: src/kjarapp.cpp:69
+#, kde-format
+msgid "Could not create %1."
+msgstr "%1 oluşturulamadı."
+
+#: src/kjarapp.cpp:116
+#, kde-format
+msgid "Generated %1 wrapper in %2."
+msgid_plural "Generated %1 wrappers in %2."
+msgstr[0] "%2 içinde %1 sargılayıcı üretildi."
+msgstr[1] "%2 içinde %1 sargılayıcı üretildi."
+
+#: src/kjarapp.cpp:119
+#, kde-format
+msgid "Skipped %1 existing non-kjar file."
+msgid_plural "Skipped %1 existing non-kjar files."
+msgstr[0] "%1 var olan KJar dışı dosya atlandı."
+msgstr[1] "%1 var olan KJar dışı dosya atlandı."
+
+#: src/kjarapp.cpp:146
+#, kde-format
+msgid "No kjar wrappers found in %1."
+msgstr "%1 içinde bulunan KJar sarmalayıcısı yok."
+
+#: src/kjarapp.cpp:149
+#, kde-format
+msgid "Removed %1 wrapper from %2."
+msgid_plural "Removed %1 wrappers from %2."
+msgstr[0] "%2 konumundan %1 sarmalayıcı kaldırıldı."
+msgstr[1] "%2 konumundan %1 sarmalayıcı kaldırıldı."
+
+#: src/kjarapp.cpp:152
+#, kde-format
+msgid "Could not remove %1 file."
+msgid_plural "Could not remove %1 files."
+msgstr[0] "%1 dosya kaldırılamadı."
+msgstr[1] "%1 dosya kaldırılamadı."
+
+#: src/main.cpp:36 src/qml/Main.qml:23 src/qml/Main.qml:80
+#, kde-format
+msgid "Java Archive Runner"
+msgstr "Java Arşivi Çalıştırıcısı"
+
+#: src/main.cpp:38
+#, kde-format
+msgid "Run Java archives with a bundled OpenJDK"
+msgstr "Java arşivlerini, birlikte sunulan bir OpenJDK ile çalıştırın"
+
+#: src/main.cpp:40
+#, kde-format
+msgid "Copyright 2026 Hadi Chokr"
+msgstr "© 2026 Hadi Chokr"
+
+#: src/main.cpp:294
+#, kde-format
+msgid "Could not start the bundled Java runtime."
+msgstr "Birlikte sunulan Java çalışma zamanı başlatılamadı."
+
+#: src/main.cpp:306
+#, kde-format
+msgid "Java terminated abnormally."
+msgstr "Java, normal olmayan bir biçimde sonlandı."
+
+#: src/main.cpp:306
+#, kde-format
+msgid "Java exited with an error (exit code %1)."
+msgstr "Java, bir hata ile çıktı (çıkış kodu %1)."
+
+#: src/main.cpp:308
+#, kde-format
+msgid "(output truncated, showing the last 64 KiB)"
+msgstr "(çıktı kısaltıldı; yalnızca son 64 KiB gösteriliyor)"
+
+#: src/main.cpp:332
+#, kde-format
+msgid ""
+"File does not exist or cannot be accessed.\n"
+"KJar can only see your Home directory by default.\n"
+"If the file exists elsewhere, move it to your Home directory or expand "
+"KJar's permissions in System Settings."
+msgstr ""
+"Dosya yok değil veya erişilemiyor.\n"
+"KJar varsayılan olarak yalnızca ana klasörünüzü görebilir.\n"
+"Dosya başka bir yerde ise onu ana klasörünüze taşıyın veya sistem "
+"ayarlarında KJar’ın izinlerini genişletin."
+
+#: src/qml/ErrorDialog.qml:17 src/qml/ErrorDialog.qml:20
+#: src/qml/ErrorDialog.qml:39
+#, kde-format
+msgid "Java Application Error"
+msgstr "Java Uygulaması Hatası"
+
+#: src/qml/ErrorDialog.qml:47
+#, kde-format
+msgid "Error details:"
+msgstr "Hata ayrıntıları:"
+
+#: src/qml/ErrorDialog.qml:76
+#, kde-format
+msgid ""
+"If this application requires external modules or libraries, place them in "
+"<b>~/.local/share/kjar/modules/</b> and try again."
+msgstr ""
+"Eğer bu uygulama ek modüllere veya kitaplıklara gereksinim duyuyorsa onları "
+"<b>~/.local/share/kjar/modules/</b> konumuna yerleştirin ve yeniden deneyin."
+
+#: src/qml/ErrorDialog.qml:81
+#, kde-format
+msgid "Close"
+msgstr "Kapat"
+
+#: src/qml/Main.qml:48
+#, kde-format
+msgid "Available JDK Tools"
+msgstr "Kullanılabilir JDK Araçları"
+
+#: src/qml/Main.qml:85
+#, kde-format
+msgid "Run JAR"
+msgstr "JAR Çalıştır"
+
+#: src/qml/Main.qml:91
+#, kde-format
+msgid "Advanced"
+msgstr "Gelişmiş"
+
+#: src/qml/Main.qml:94
+#, kde-format
+msgid "Show Available Tools"
+msgstr "Kullanılabilir Araçları Göster"
+
+#: src/qml/Main.qml:100
+#, kde-format
+msgid "Generate Wrappers"
+msgstr "Sarmalayıcılar Oluştur"
+
+#: src/qml/Main.qml:109
+#, kde-format
+msgid "Remove Wrappers"
+msgstr "Sarmalayıcıları Kaldır"
+
+#: src/qml/Main.qml:118
+#, kde-format
+msgid "Open Modules Folder"
+msgstr "Modüller Klasörünü Aç"
+
+#: src/qml/Main.qml:125
+#, kde-format
+msgid "About"
+msgstr "Hakkında"
+
+#: src/qml/Main.qml:155
+#, kde-format
+msgid "Run a JAR File"
+msgstr "Bir JAR dosyası çalıştırın"
+
+#: src/qml/Main.qml:162
+#, kde-format
+msgid ""
+"Select a Java archive (.jar) to run it with the bundled OpenJDK runtime."
+msgstr ""
+"Birlikte verilen OpenJDK çalışma zamanı ile çalıştırmak üzere bir Java "
+"arşivi (*.jar) seçin."
+
+#: src/qml/Main.qml:170
+#, kde-format
+msgid "Select JAR File…"
+msgstr "JAR Dosyası Seç…"
+
+#: src/qml/Main.qml:185
+#, kde-format
+msgid "Select JAR File"
+msgstr "JAR Dosyası Seç"
+
+#: src/qml/Main.qml:186
+#, kde-format
+msgid "Java archives (*.jar)"
+msgstr "Java arşivleri (*.jar)"
