@@ -1,0 +1,219 @@
+# Spanish translations for org.kde.kjar.po package.
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the kjar package.
+# Automatically generated, 2026.
+#
+# SPDX-FileCopyrightText: 2026 Eloy Cuadra <ecuadra@eloihr.net>
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.kjar\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-28 01:12+0000\n"
+"PO-Revision-Date: 2026-12-01 21:30+0100\n"
+"Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
+"Language-Team: Spanish <kde-l10n-es@kde.org>\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Eloy Cuadra"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "ecuadra@eloihr.net"
+
+#: src/kjarapp.cpp:48
+#, kde-format
+msgid "%1 does not exist or cannot be accessed."
+msgstr "%1 no existe o no se puede acceder a él."
+
+#: src/kjarapp.cpp:54 src/main.cpp:338
+#, kde-format
+msgid "Failed to launch %1."
+msgstr "No se ha podido lanzar %1."
+
+#: src/kjarapp.cpp:69
+#, kde-format
+msgid "Could not create %1."
+msgstr "No se ha podido crear %1."
+
+#: src/kjarapp.cpp:116
+#, kde-format
+msgid "Generated %1 wrapper in %2."
+msgid_plural "Generated %1 wrappers in %2."
+msgstr[0] "%1 envoltorio generado en %2."
+msgstr[1] "%1 envoltorios generados en %2."
+
+#: src/kjarapp.cpp:119
+#, kde-format
+msgid "Skipped %1 existing non-kjar file."
+msgid_plural "Skipped %1 existing non-kjar files."
+msgstr[0] "Se ha omitido %1 archivo no kjar existente."
+msgstr[1] "Se han omitido %1 archivos no kjar existentes."
+
+#: src/kjarapp.cpp:146
+#, kde-format
+msgid "No kjar wrappers found in %1."
+msgstr "No se han encontrado envoltorios kjar en %1."
+
+#: src/kjarapp.cpp:149
+#, kde-format
+msgid "Removed %1 wrapper from %2."
+msgid_plural "Removed %1 wrappers from %2."
+msgstr[0] "Se ha eliminado %1 envoltorio de %2."
+msgstr[1] "Se han eliminado %1 envoltorios de %2."
+
+#: src/kjarapp.cpp:152
+#, kde-format
+msgid "Could not remove %1 file."
+msgid_plural "Could not remove %1 files."
+msgstr[0] "No se ha podido eliminar %1 archivo."
+msgstr[1] "No se han podido eliminar %1 archivos."
+
+#: src/main.cpp:36 src/qml/Main.qml:23 src/qml/Main.qml:80
+#, kde-format
+msgid "Java Archive Runner"
+msgstr "Ejecutor de archivos Java"
+
+#: src/main.cpp:38
+#, kde-format
+msgid "Run Java archives with a bundled OpenJDK"
+msgstr "Ejecutar archivos Java con un OpenJDK integrado"
+
+#: src/main.cpp:40
+#, kde-format
+msgid "Copyright 2026 Hadi Chokr"
+msgstr "Copyright 2026 Hadi Chokr"
+
+#: src/main.cpp:294
+#, kde-format
+msgid "Could not start the bundled Java runtime."
+msgstr "No se ha podido iniciar el entorno de ejecución Java integrado."
+
+#: src/main.cpp:306
+#, kde-format
+msgid "Java terminated abnormally."
+msgstr "Java ha terminado de forma anormal."
+
+#: src/main.cpp:306
+#, kde-format
+msgid "Java exited with an error (exit code %1)."
+msgstr "Java ha salido con un error (código de salida %1)."
+
+#: src/main.cpp:308
+#, kde-format
+msgid "(output truncated, showing the last 64 KiB)"
+msgstr "(salida truncada, se muestran los últimos 64 KiB)"
+
+#: src/main.cpp:332
+#, kde-format
+msgid ""
+"File does not exist or cannot be accessed.\n"
+"KJar can only see your Home directory by default.\n"
+"If the file exists elsewhere, move it to your Home directory or expand "
+"KJar's permissions in System Settings."
+msgstr ""
+"El archivo no existe o no se puede acceder a él.\n"
+"KJar solo puede ver su carpeta personal de forma predeterminada.\n"
+"Si el archivo existe en otra parte, muévalo a su carpeta personal o amplíe "
+"los permisos de KJar en las «Preferencias del sistema»."
+
+#: src/qml/ErrorDialog.qml:17 src/qml/ErrorDialog.qml:20
+#: src/qml/ErrorDialog.qml:39
+#, kde-format
+msgid "Java Application Error"
+msgstr "Error de aplicación Java"
+
+#: src/qml/ErrorDialog.qml:47
+#, kde-format
+msgid "Error details:"
+msgstr "Detalles del error:"
+
+#: src/qml/ErrorDialog.qml:76
+#, kde-format
+msgid ""
+"If this application requires external modules or libraries, place them in "
+"<b>~/.local/share/kjar/modules/</b> and try again."
+msgstr ""
+"Si esta aplicación necesita módulos o bibliotecas externas, colóquelas en "
+"<b>~/.local/share/kjar/modules/</b> y vuelva a probar."
+
+#: src/qml/ErrorDialog.qml:81
+#, kde-format
+msgid "Close"
+msgstr "Cerrar"
+
+#: src/qml/Main.qml:48
+#, kde-format
+msgid "Available JDK Tools"
+msgstr "Herramientas JDK disponibles"
+
+#: src/qml/Main.qml:85
+#, kde-format
+msgid "Run JAR"
+msgstr "Ejecutar JAR"
+
+#: src/qml/Main.qml:91
+#, kde-format
+msgid "Advanced"
+msgstr "Avanzado"
+
+#: src/qml/Main.qml:94
+#, kde-format
+msgid "Show Available Tools"
+msgstr "Mostrar las herramientas disponibles"
+
+#: src/qml/Main.qml:100
+#, kde-format
+msgid "Generate Wrappers"
+msgstr "Generar envoltorios"
+
+#: src/qml/Main.qml:109
+#, kde-format
+msgid "Remove Wrappers"
+msgstr "Eliminar envoltorios"
+
+#: src/qml/Main.qml:118
+#, kde-format
+msgid "Open Modules Folder"
+msgstr "Abrir la carpeta de módulos"
+
+#: src/qml/Main.qml:125
+#, kde-format
+msgid "About"
+msgstr "Acerca de"
+
+#: src/qml/Main.qml:155
+#, kde-format
+msgid "Run a JAR File"
+msgstr "Ejecutar un archivo JAR"
+
+#: src/qml/Main.qml:162
+#, kde-format
+msgid ""
+"Select a Java archive (.jar) to run it with the bundled OpenJDK runtime."
+msgstr ""
+"Seleccione un archivo Java (.jar) para ejecutarlo con el entorno OpenJDK "
+"integrado."
+
+#: src/qml/Main.qml:170
+#, kde-format
+msgid "Select JAR File…"
+msgstr "Seleccionar archivo JAR…"
+
+#: src/qml/Main.qml:185
+#, kde-format
+msgid "Select JAR File"
+msgstr "Seleccionar archivo JAR"
+
+#: src/qml/Main.qml:186
+#, kde-format
+msgid "Java archives (*.jar)"
+msgstr "Archivos Java (*.jar)"

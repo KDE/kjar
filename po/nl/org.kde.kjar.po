@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: kjar\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-28 01:12+0000\n"
-"PO-Revision-Date: 2026-11-28 15:00+0100\n"
-"Last-Translator: freek <freekdekruijf@kde.nl>\n"
+"PO-Revision-Date: 2026-12-01 15:49+0100\n"
+"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.04.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -46,34 +46,34 @@ msgstr "Kon %1 niet aanmaken."
 #, kde-format
 msgid "Generated %1 wrapper in %2."
 msgid_plural "Generated %1 wrappers in %2."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 wrapper gegenereerd in %2."
+msgstr[1] "%1 wrappers gegenereerd in %2."
 
 #: src/kjarapp.cpp:119
 #, kde-format
 msgid "Skipped %1 existing non-kjar file."
 msgid_plural "Skipped %1 existing non-kjar files."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 bestaand niet-kjar-bestand overgeslagen."
+msgstr[1] "%1 bestaande niet-kjar-bestanden overgeslagen."
 
 #: src/kjarapp.cpp:146
 #, kde-format
 msgid "No kjar wrappers found in %1."
-msgstr ""
+msgstr "Geen kjar-wrappers gevonden in %1."
 
 #: src/kjarapp.cpp:149
 #, kde-format
 msgid "Removed %1 wrapper from %2."
 msgid_plural "Removed %1 wrappers from %2."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 wrapper uit %2 verwijderd."
+msgstr[1] "%1 wrappers uit %2 verwijderd."
 
 #: src/kjarapp.cpp:152
 #, kde-format
 msgid "Could not remove %1 file."
 msgid_plural "Could not remove %1 files."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Kon %1 bestand niet verwijderen."
+msgstr[1] "Kon %1 bestanden niet verwijderen."
 
 #: src/main.cpp:36 src/qml/Main.qml:23 src/qml/Main.qml:80
 #, kde-format
@@ -83,32 +83,32 @@ msgstr "Java-archiefuitvoerder"
 #: src/main.cpp:38
 #, kde-format
 msgid "Run Java archives with a bundled OpenJDK"
-msgstr ""
+msgstr "Java-archieven uitvoeren met een meegeleverde OpenJDK"
 
 #: src/main.cpp:40
 #, kde-format
 msgid "Copyright 2026 Hadi Chokr"
-msgstr ""
+msgstr "Copyright 2026 Hadi Chokr"
 
 #: src/main.cpp:294
 #, kde-format
 msgid "Could not start the bundled Java runtime."
-msgstr ""
+msgstr "De meegeleverde Java-runtime kon niet worden gestart."
 
 #: src/main.cpp:306
 #, kde-format
 msgid "Java terminated abnormally."
-msgstr ""
+msgstr "Java werd abnormaal beëindigd."
 
 #: src/main.cpp:306
 #, kde-format
 msgid "Java exited with an error (exit code %1)."
-msgstr ""
+msgstr "Java is afgesloten met een fout (exitcode %1)."
 
 #: src/main.cpp:308
 #, kde-format
 msgid "(output truncated, showing the last 64 KiB)"
-msgstr ""
+msgstr "(uitvoer afgekort, de laatste 64 KiB worden getoond)"
 
 #: src/main.cpp:332
 #, kde-format
@@ -118,12 +118,16 @@ msgid ""
 "If the file exists elsewhere, move it to your Home directory or expand "
 "KJar's permissions in System Settings."
 msgstr ""
+"Het bestand bestaat niet of is niet toegankelijk.\n"
+"KJar heeft standaard alleen toegang tot uw thuismap.\n"
+"Als het bestand zich elders bevindt, verplaats het dan naar uw thuismap of "
+"breid de rechten van KJar uit via de systeeminstellingen."
 
 #: src/qml/ErrorDialog.qml:17 src/qml/ErrorDialog.qml:20
 #: src/qml/ErrorDialog.qml:39
 #, kde-format
 msgid "Java Application Error"
-msgstr ""
+msgstr "Fout in Java-toepassing"
 
 #: src/qml/ErrorDialog.qml:47
 #, kde-format
@@ -136,6 +140,8 @@ msgid ""
 "If this application requires external modules or libraries, place them in "
 "<b>~/.local/share/kjar/modules/</b> and try again."
 msgstr ""
+"Als deze toepassing externe modules of bibliotheken vereist, plaats deze dan "
+"in <b>~/.local/share/kjar/modules/</b> en probeer het opnieuw."
 
 #: src/qml/ErrorDialog.qml:81
 #, kde-format
@@ -145,12 +151,12 @@ msgstr "Sluiten"
 #: src/qml/Main.qml:48
 #, kde-format
 msgid "Available JDK Tools"
-msgstr ""
+msgstr "Beschikbare JDK-hulpmiddelen"
 
 #: src/qml/Main.qml:85
 #, kde-format
 msgid "Run JAR"
-msgstr ""
+msgstr "JAR uitvoeren"
 
 #: src/qml/Main.qml:91
 #, kde-format
@@ -160,22 +166,22 @@ msgstr "Geavanceerd"
 #: src/qml/Main.qml:94
 #, kde-format
 msgid "Show Available Tools"
-msgstr ""
+msgstr "Beschikbare hulpmiddelen tonen"
 
 #: src/qml/Main.qml:100
 #, kde-format
 msgid "Generate Wrappers"
-msgstr ""
+msgstr "Wrappers genereren"
 
 #: src/qml/Main.qml:109
 #, kde-format
 msgid "Remove Wrappers"
-msgstr ""
+msgstr "Wrappers verwijderen"
 
 #: src/qml/Main.qml:118
 #, kde-format
 msgid "Open Modules Folder"
-msgstr ""
+msgstr "Map Modulen openen"
 
 #: src/qml/Main.qml:125
 #, kde-format
@@ -185,25 +191,27 @@ msgstr "Info over"
 #: src/qml/Main.qml:155
 #, kde-format
 msgid "Run a JAR File"
-msgstr ""
+msgstr "Een JAR-bestand uitvoeren"
 
 #: src/qml/Main.qml:162
 #, kde-format
 msgid ""
 "Select a Java archive (.jar) to run it with the bundled OpenJDK runtime."
 msgstr ""
+"Selecteer een Java-archief (.jar) om dit uit te voeren met de meegeleverde "
+"OpenJDK-runtime."
 
 #: src/qml/Main.qml:170
 #, kde-format
 msgid "Select JAR File…"
-msgstr ""
+msgstr "JAR-bestand selecteren…"
 
 #: src/qml/Main.qml:185
 #, kde-format
 msgid "Select JAR File"
-msgstr ""
+msgstr "JAR-bestand selecteren"
 
 #: src/qml/Main.qml:186
 #, kde-format
 msgid "Java archives (*.jar)"
-msgstr ""
+msgstr "Java-archieven (*.jar)"
