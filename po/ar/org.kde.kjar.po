@@ -1,0 +1,232 @@
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the kjar package.
+# SPDX-FileCopyrightText: 2026 Zayed Al-Saidi <zayed.alsaidi@gmail.com>
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kjar\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-28 01:12+0000\n"
+"PO-Revision-Date: 2026-12-03 15:35+0400\n"
+"Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
+"Language-Team: ar\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+"X-Generator: Lokalize 26.08.1\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "زايد السعيدي"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "zayed.alsaidi@gmail.com"
+
+#: src/kjarapp.cpp:48
+#, kde-format
+msgid "%1 does not exist or cannot be accessed."
+msgstr "%1 غير موجود أو لا يمكن الوصول إليه."
+
+#: src/kjarapp.cpp:54 src/main.cpp:338
+#, kde-format
+msgid "Failed to launch %1."
+msgstr "فشل تشغيل %1."
+
+#: src/kjarapp.cpp:69
+#, kde-format
+msgid "Could not create %1."
+msgstr "تعذّر إنشاء %1."
+
+#: src/kjarapp.cpp:116
+#, kde-format
+msgid "Generated %1 wrapper in %2."
+msgid_plural "Generated %1 wrappers in %2."
+msgstr[0] "لم يُولَّد أي غلاف في %2."
+msgstr[1] "وُلِّد غلاف واحد في %2."
+msgstr[2] "وُلِّد غلافان في %2."
+msgstr[3] "وُلِّدت %1 أغلفة في %2."
+msgstr[4] "وُلِّد %1 غلافًا في %2."
+msgstr[5] "وُلِّد %1 غلاف في %2."
+
+#: src/kjarapp.cpp:119
+#, kde-format
+msgid "Skipped %1 existing non-kjar file."
+msgid_plural "Skipped %1 existing non-kjar files."
+msgstr[0] "لم يُتخطَّ أي ملف موجود غير تابع لـ kjar."
+msgstr[1] "تُخُطِّيَ ملف واحد موجود غير تابع لـ kjar."
+msgstr[2] "تُخُطِّيَ ملفان موجودان غير تابعين لـ kjar."
+msgstr[3] "تُخُطِّيَت %1 ملفات موجودة غير تابعة لـ kjar."
+msgstr[4] "تُخُطِّيَ %1 ملفًا موجودًا غير تابع لـ kjar."
+msgstr[5] "تُخُطِّيَ %1 ملف موجود غير تابع لـ kjar."
+
+#: src/kjarapp.cpp:146
+#, kde-format
+msgid "No kjar wrappers found in %1."
+msgstr "لم يُعثر على أغلفة kjar في %1."
+
+#: src/kjarapp.cpp:149
+#, kde-format
+msgid "Removed %1 wrapper from %2."
+msgid_plural "Removed %1 wrappers from %2."
+msgstr[0] "لم يُزَل أي غلاف من %2."
+msgstr[1] "أُزيل غلاف واحد من %2."
+msgstr[2] "أُزيل غلافان من %2."
+msgstr[3] "أُزيلت %1 أغلفة من %2."
+msgstr[4] "أُزيل %1 غلافًا من %2."
+msgstr[5] "أُزيل %1 غلاف من %2."
+
+#: src/kjarapp.cpp:152
+#, kde-format
+msgid "Could not remove %1 file."
+msgid_plural "Could not remove %1 files."
+msgstr[0] "لم تتعذر إزالة أي ملف."
+msgstr[1] "تعذرت إزالة ملف واحد."
+msgstr[2] "تعذرت إزالة ملفين."
+msgstr[3] "تعذرت إزالة %1 ملفات."
+msgstr[4] "تعذرت إزالة %1 ملفًا."
+msgstr[5] "تعذرت إزالة %1 ملف."
+
+#: src/main.cpp:36 src/qml/Main.qml:23 src/qml/Main.qml:80
+#, kde-format
+msgid "Java Archive Runner"
+msgstr "مشغل أرشيف Java"
+
+#: src/main.cpp:38
+#, kde-format
+msgid "Run Java archives with a bundled OpenJDK"
+msgstr "شغّل أرشيفات Java مع OpenJDK مضمّن"
+
+#: src/main.cpp:40
+#, kde-format
+msgid "Copyright 2026 Hadi Chokr"
+msgstr "حقوق النشر 2026 Hadi Chokr"
+
+#: src/main.cpp:294
+#, kde-format
+msgid "Could not start the bundled Java runtime."
+msgstr "تعذّر بدء بيئة تشغيل Java المضمّنة."
+
+#: src/main.cpp:306
+#, kde-format
+msgid "Java terminated abnormally."
+msgstr "انتهت Java بشكل غير طبيعي."
+
+#: src/main.cpp:306
+#, kde-format
+msgid "Java exited with an error (exit code %1)."
+msgstr "خرجت Java بخطأ (رمز الخروج %1)."
+
+#: src/main.cpp:308
+#, kde-format
+msgid "(output truncated, showing the last 64 KiB)"
+msgstr "(المخرجات مقتطعة، تُعرض آخر 64 KiB)"
+
+#: src/main.cpp:332
+#, kde-format
+msgid ""
+"File does not exist or cannot be accessed.\n"
+"KJar can only see your Home directory by default.\n"
+"If the file exists elsewhere, move it to your Home directory or expand "
+"KJar's permissions in System Settings."
+msgstr ""
+"الملف غير موجود أو لا يمكن الوصول إليه.\n"
+"يستطيع KJar رؤية مجلدك الرئيسي فقط افتراضيًا.\n"
+"إذا كان الملف موجودًا في مكان آخر، فانقله إلى مجلدك الرئيسي أو وسّع صلاحيات "
+"KJar من إعدادات النظام."
+
+#: src/qml/ErrorDialog.qml:17 src/qml/ErrorDialog.qml:20
+#: src/qml/ErrorDialog.qml:39
+#, kde-format
+msgid "Java Application Error"
+msgstr "خطأ في تطبيق Java"
+
+#: src/qml/ErrorDialog.qml:47
+#, kde-format
+msgid "Error details:"
+msgstr "تفاصيل الخطأ:"
+
+#: src/qml/ErrorDialog.qml:76
+#, kde-format
+msgid ""
+"If this application requires external modules or libraries, place them in "
+"<b>~/.local/share/kjar/modules/</b> and try again."
+msgstr ""
+"إذا كان هذا التطبيق يتطلب وحدات أو مكتبات خارجية، فضعها في <b>~/.local/share/"
+"kjar/modules/</b> وحاول مجددًا."
+
+#: src/qml/ErrorDialog.qml:81
+#, kde-format
+msgid "Close"
+msgstr "أغلق"
+
+#: src/qml/Main.qml:48
+#, kde-format
+msgid "Available JDK Tools"
+msgstr "أدوات JDK المتاحة"
+
+#: src/qml/Main.qml:85
+#, kde-format
+msgid "Run JAR"
+msgstr "شغّل JAR"
+
+#: src/qml/Main.qml:91
+#, kde-format
+msgid "Advanced"
+msgstr "متقدّم"
+
+#: src/qml/Main.qml:94
+#, kde-format
+msgid "Show Available Tools"
+msgstr "اعرض الأدوات المتاحة"
+
+#: src/qml/Main.qml:100
+#, kde-format
+msgid "Generate Wrappers"
+msgstr "ولّد الأغلفة"
+
+#: src/qml/Main.qml:109
+#, kde-format
+msgid "Remove Wrappers"
+msgstr "أزل الأغلفة"
+
+#: src/qml/Main.qml:118
+#, kde-format
+msgid "Open Modules Folder"
+msgstr "افتح مجلد الوحدات"
+
+#: src/qml/Main.qml:125
+#, kde-format
+msgid "About"
+msgstr "عن"
+
+#: src/qml/Main.qml:155
+#, kde-format
+msgid "Run a JAR File"
+msgstr "شغّل ملف JAR"
+
+#: src/qml/Main.qml:162
+#, kde-format
+msgid ""
+"Select a Java archive (.jar) to run it with the bundled OpenJDK runtime."
+msgstr "اختر أرشيف Java ‏(.jar) لتشغيله ببيئة تشغيل OpenJDK المضمّنة."
+
+#: src/qml/Main.qml:170
+#, kde-format
+msgid "Select JAR File…"
+msgstr "اختر ملف JAR…"
+
+#: src/qml/Main.qml:185
+#, kde-format
+msgid "Select JAR File"
+msgstr "اختر ملف JAR"
+
+#: src/qml/Main.qml:186
+#, kde-format
+msgid "Java archives (*.jar)"
+msgstr "أرشيفات Java ‏(*.jar)"
