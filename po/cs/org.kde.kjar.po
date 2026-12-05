@@ -1,116 +1,118 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR This file is copyright:
+# Copyright (C) 2026 This file is copyright:
 # This file is distributed under the same license as the kjar package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: kjar\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-28 01:12+0000\n"
-"PO-Revision-Date: 2026-12-03 01:32+0100\n"
+"PO-Revision-Date: 2026-12-03 23:35+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
-"Language-Team: LANGUAGE <kde-i18n-doc@kde.org>\n"
+"Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Poedit 3.10\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr ""
+msgstr "Libor Filípek"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr ""
+msgstr "libor.filipek@gmail.com"
 
 #: src/kjarapp.cpp:48
 #, kde-format
 msgid "%1 does not exist or cannot be accessed."
-msgstr ""
+msgstr "%1 neexistuje nebo k němu nelze získat přístup."
 
 #: src/kjarapp.cpp:54 src/main.cpp:338
 #, kde-format
 msgid "Failed to launch %1."
-msgstr ""
+msgstr "Spuštění %1 se nezdařilo."
 
 #: src/kjarapp.cpp:69
 #, kde-format
 msgid "Could not create %1."
-msgstr ""
+msgstr "Nelze vytvořit %1."
 
 #: src/kjarapp.cpp:116
 #, kde-format
 msgid "Generated %1 wrapper in %2."
 msgid_plural "Generated %1 wrappers in %2."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "V %2 byl vygenerován %1 wrapper."
+msgstr[1] "V %2 byly vygenerovány %1 wrappery."
+msgstr[2] "V %2 bylo vygenerováno %1 wrapperů."
 
 #: src/kjarapp.cpp:119
 #, kde-format
 msgid "Skipped %1 existing non-kjar file."
 msgid_plural "Skipped %1 existing non-kjar files."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Přeskočen %1 existující soubor, který není ve formátu kjar."
+msgstr[1] "Přeskočeny %1 existující soubory, které nejsou ve formátu kjar."
+msgstr[2] "Přeskočeno %1 existujících souborů, které nejsou ve formátu kjar."
 
 #: src/kjarapp.cpp:146
 #, kde-format
 msgid "No kjar wrappers found in %1."
-msgstr ""
+msgstr "V %1 nebyly nalezeny žádné kjar wrappery."
 
 #: src/kjarapp.cpp:149
 #, kde-format
 msgid "Removed %1 wrapper from %2."
 msgid_plural "Removed %1 wrappers from %2."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Z %2 byl odstraněn %1 wrapper."
+msgstr[1] "Z %2 byly odstraněny %1 wrappery."
+msgstr[2] "Z %2 bylo odstraněno %1 wrapperů."
 
 #: src/kjarapp.cpp:152
 #, kde-format
 msgid "Could not remove %1 file."
 msgid_plural "Could not remove %1 files."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 soubor se nepodařilo odstranit."
+msgstr[1] "%1 soubory se nepodařilo odstranit."
+msgstr[2] "%1 souborů se nepodařilo odstranit."
 
 #: src/main.cpp:36 src/qml/Main.qml:23 src/qml/Main.qml:80
 #, kde-format
 msgid "Java Archive Runner"
-msgstr ""
+msgstr "Spouštěč archivů Java"
 
 #: src/main.cpp:38
 #, kde-format
 msgid "Run Java archives with a bundled OpenJDK"
-msgstr ""
+msgstr "Spouštění archivů Java pomocí přiloženého OpenJDK"
 
 #: src/main.cpp:40
 #, kde-format
 msgid "Copyright 2026 Hadi Chokr"
-msgstr ""
+msgstr "Autorská práva 2026 Hadi Chokr"
 
 #: src/main.cpp:294
 #, kde-format
 msgid "Could not start the bundled Java runtime."
-msgstr ""
+msgstr "Nepodařilo se spustit přiložené běhové prostředí Java."
 
 #: src/main.cpp:306
 #, kde-format
 msgid "Java terminated abnormally."
-msgstr ""
+msgstr "Java se nečekaně ukončila."
 
 #: src/main.cpp:306
 #, kde-format
 msgid "Java exited with an error (exit code %1)."
-msgstr ""
+msgstr "Java byla ukončena s chybou (kód ukončení %1)."
 
 #: src/main.cpp:308
 #, kde-format
 msgid "(output truncated, showing the last 64 KiB)"
-msgstr ""
+msgstr "(výstup zkrácen, zobrazeno posledních 64 KiB)"
 
 #: src/main.cpp:332
 #, kde-format
@@ -120,17 +122,21 @@ msgid ""
 "If the file exists elsewhere, move it to your Home directory or expand "
 "KJar's permissions in System Settings."
 msgstr ""
+"Soubor neexistuje nebo k němu není možný přístup.\n"
+"KJar ve výchozím nastavení vidí pouze váš domovský adresář.\n"
+"Pokud soubor existuje jinde, přesuňte jej do svého domovského adresáře nebo "
+"v systémových nastaveních rozšiřte oprávnění aplikace KJar."
 
 #: src/qml/ErrorDialog.qml:17 src/qml/ErrorDialog.qml:20
 #: src/qml/ErrorDialog.qml:39
 #, kde-format
 msgid "Java Application Error"
-msgstr ""
+msgstr "Chyba aplikace Java"
 
 #: src/qml/ErrorDialog.qml:47
 #, kde-format
 msgid "Error details:"
-msgstr ""
+msgstr "Podrobnosti o chybě:"
 
 #: src/qml/ErrorDialog.qml:76
 #, kde-format
@@ -138,74 +144,78 @@ msgid ""
 "If this application requires external modules or libraries, place them in "
 "<b>~/.local/share/kjar/modules/</b> and try again."
 msgstr ""
+"Pokud tato aplikace vyžaduje externí moduly nebo knihovny, umístěte je do "
+"adresáře <b>~/.local/share/kjar/modules/</b> a zkuste to znovu."
 
 #: src/qml/ErrorDialog.qml:81
 #, kde-format
 msgid "Close"
-msgstr ""
+msgstr "Zavřít"
 
 #: src/qml/Main.qml:48
 #, kde-format
 msgid "Available JDK Tools"
-msgstr ""
+msgstr "Dostupné nástroje JDK"
 
 #: src/qml/Main.qml:85
 #, kde-format
 msgid "Run JAR"
-msgstr ""
+msgstr "Spustit JAR"
 
 #: src/qml/Main.qml:91
 #, kde-format
 msgid "Advanced"
-msgstr ""
+msgstr "Pokročilé"
 
 #: src/qml/Main.qml:94
 #, kde-format
 msgid "Show Available Tools"
-msgstr ""
+msgstr "Zobrazit dostupné nástroje"
 
 #: src/qml/Main.qml:100
 #, kde-format
 msgid "Generate Wrappers"
-msgstr ""
+msgstr "Generovat wrappery"
 
 #: src/qml/Main.qml:109
 #, kde-format
 msgid "Remove Wrappers"
-msgstr ""
+msgstr "Odstranit wrappery"
 
 #: src/qml/Main.qml:118
 #, kde-format
 msgid "Open Modules Folder"
-msgstr ""
+msgstr "Otevřít složku modulů"
 
 #: src/qml/Main.qml:125
 #, kde-format
 msgid "About"
-msgstr ""
+msgstr "O aplikaci"
 
 #: src/qml/Main.qml:155
 #, kde-format
 msgid "Run a JAR File"
-msgstr ""
+msgstr "Spustit soubor JAR"
 
 #: src/qml/Main.qml:162
 #, kde-format
 msgid ""
 "Select a Java archive (.jar) to run it with the bundled OpenJDK runtime."
 msgstr ""
+"Vyberte archiv Java (.jar), který chcete spustit pomocí přiloženého běhového "
+"prostředí OpenJDK."
 
 #: src/qml/Main.qml:170
 #, kde-format
 msgid "Select JAR File…"
-msgstr ""
+msgstr "Vybrat soubor JAR…"
 
 #: src/qml/Main.qml:185
 #, kde-format
 msgid "Select JAR File"
-msgstr ""
+msgstr "Vybrat soubor JAR"
 
 #: src/qml/Main.qml:186
 #, kde-format
 msgid "Java archives (*.jar)"
-msgstr ""
+msgstr "Archívy Java (*.jar)"
