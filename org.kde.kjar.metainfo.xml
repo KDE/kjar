@@ -14,6 +14,10 @@
   <name xml:lang="pt-BR">Executador de Arquivos Java</name>
   <name xml:lang="ru">Запуск архивов Java</name>
   <name xml:lang="sl">Java Archive Runner</name>
+  <name xml:lang="sr">Извођач јаванских архива</name>
+  <name xml:lang="sr-Latn">Izvođač javanskih arhiva</name>
+  <name xml:lang="sr-ijekavian">Извођач јаванских архива</name>
+  <name xml:lang="sr-ijekavianlatin">Izvođač javanskih arhiva</name>
   <name xml:lang="tr">Java Arşivi Çalıştırıcısı</name>
   <name xml:lang="uk">Засіб запуску архівів Java</name>
   <name xml:lang="uz">Java arxivlarini işga tuşirgiç</name>
@@ -28,6 +32,10 @@
   <summary xml:lang="pt-BR">Execute arquivos JAR com um OpenJDK integrado</summary>
   <summary xml:lang="ru">Запуск файлов JAR с помощью встроенного OpenJDK</summary>
   <summary xml:lang="sl">Zažene datoteke JAR s priloženim OpenJDK</summary>
+  <summary xml:lang="sr">Покретање ЈАР фајлова помоћу уграђеног ОпенЈДК‑а</summary>
+  <summary xml:lang="sr-Latn">Pokretanje JAR fajlova pomoću ugrađenog OpenJDK‑a</summary>
+  <summary xml:lang="sr-ijekavian">Покретање ЈАР фајлова помоћу уграђеног ОпенЈДК‑а</summary>
+  <summary xml:lang="sr-ijekavianlatin">Pokretanje JAR fajlova pomoću ugrađenog OpenJDK‑a</summary>
   <summary xml:lang="tr">Java arşivlerini, birlikte sunulan bir OpenJDK ile çalıştırın</summary>
   <summary xml:lang="uk">Запуск файлів JAR за допомогою вбудованого OpenJDK</summary>
   <summary xml:lang="uz">Içki OpenJDK bilan JAR fayllarini işga tuşiriş</summary>
@@ -58,6 +66,10 @@
     <p xml:lang="pt-BR">O kjar executa arquivos Java (JARs) utilizando um ambiente de execução OpenJDK integrado, contando com uma interface Kirigami para abrir esses arquivos e examinar eventuais falhas. O JavaFX está incluído, e módulos adicionais podem ser adicionados a um diretório do usuário.</p>
     <p xml:lang="ru">kjar запускает архивы Java с помощью встроенной среды выполнения OpenJDK и предоставляет интерфейс Kirigami для открытия файлов JAR и разбора сбоев. В комплект входит JavaFX, а дополнительные модули можно поместить в папку пользователя.</p>
     <p xml:lang="sl">kjar izvaja arhive Java s pomočjo vključenega izvajalnega okolja OpenJDK ter ponuja vmesnik Kirigami za odpiranje datotek JAR in pregledovanje napak. Vključeno je okolje JavaFX, v uporabniški imenik pa je mogoče dodati še dodatne module.</p>
+    <p xml:lang="sr">kjar покреће јаванске архиве у уграђеном извршном окружењу ОпенЈДК‑а, са сучељем у Киригамију за отварање ЈАР фајлова и преглед грешака. Укључен је и JavaFX, а додатни модули могу да се убаце у корисничку фасциклу.</p>
+    <p xml:lang="sr-Latn">kjar pokreće javanske arhive u ugrađenom izvršnom okruženju OpenJDK‑a, sa sučeljem u Kirigamiju za otvaranje JAR fajlova i pregled grešaka. Uključen je i JavaFX, a dodatni moduli mogu da se ubace u korisničku fasciklu.</p>
+    <p xml:lang="sr-ijekavian">kjar покреће јаванске архиве у уграђеном извршном окружењу ОпенЈДК‑а, са сучељем у Киригамију за отварање ЈАР фајлова и преглед грешака. Укључен је и JavaFX, а додатни модули могу да се убаце у корисничку фасциклу.</p>
+    <p xml:lang="sr-ijekavianlatin">kjar pokreće javanske arhive u ugrađenom izvršnom okruženju OpenJDK‑a, sa sučeljem u Kirigamiju za otvaranje JAR fajlova i pregled grešaka. Uključen je i JavaFX, a dodatni moduli mogu da se ubace u korisničku fasciklu.</p>
     <p xml:lang="tr">KJar, Java arşivlerini, beraberinde gelen bir OpenJDK çalışma ortamını kullanarak çalıştırır; JAR dosyalarını açmak ve hataları incelemek içinse bir Kirigami arayüzü sunar. JavaFX dahil olup, kullanıcı dizinine ek modüller de eklenebilir.</p>
     <p xml:lang="uk">kjar запускає архіви Java, використовуючи вбудоване середовище виконання OpenJDK; програма має інтерфейс Kirigami для відкриття файлів JAR і перегляду відомостей про помилки. JavaFX входить до складу пакунка, а додаткові модулі можна розмістити у каталозі користувача.</p>
     <p xml:lang="uz">kjar JAR fayllarini oçiş va xatoliklarni tekşiriş uçun Kirigami interfeysi bilan içki OpenJDK muhiti orqali Java arxivlarini işga tuşiradi. JavaFX tarkibiga kiritilgan bölib, qöşimça modullarni foydalanuvçi katalogiga joylaştiriş mumkin.</p>
@@ -75,6 +87,10 @@
     <p xml:lang="pt-BR">Também é possível gerar wrapper scripts para que as ferramentas do JDK incluídas se comportem como um JDK do sistema na linha de comando.</p>
     <p xml:lang="ru">Также kjar может создавать сценарии-обёртки, чтобы встроенные инструменты JDK работали в командной строке как системный JDK.</p>
     <p xml:lang="sl">Prav tako lahko ustvari ovojne skripte, s katerimi se orodja JDK v paketu v ukazni vrstici obnašajo tako kot sistemski JDK.</p>
+    <p xml:lang="sr">Уме и да генерише омотачке скрипте, тако да се уграђене ЈДК алатке у командној линији понашају као системски ЈДК.</p>
+    <p xml:lang="sr-Latn">Ume i da generiše omotačke skripte, tako da se ugrađene JDK alatke u komandnoj liniji ponašaju kao sistemski JDK.</p>
+    <p xml:lang="sr-ijekavian">Умије и да генерише омотачке скрипте, тако да се уграђене ЈДК алатке у командној линији понашају као системски ЈДК.</p>
+    <p xml:lang="sr-ijekavianlatin">Umije i da generiše omotačke skripte, tako da se ugrađene JDK alatke u komandnoj liniji ponašaju kao sistemski JDK.</p>
     <p xml:lang="tr">Ayrıca, paketlenmiş JDK araçlarının komut satırında bir sistem JDK’sı gibi davranması için sarmalayıcı betikler de oluşturabilir.</p>
     <p xml:lang="uk">Програма також може створювати скрипти-обгортки, завдяки яким інструменти з комплекту JDK поводитимуться в командному рядку так само, як системний JDK.</p>
     <p xml:lang="uz">Şuningdek, u içki JDK vositalari buyruq satrida tizim JDK kabi işlaşi uçun örtma (wrapper) skriptlarini ham yarata oladi.</p>
@@ -94,6 +110,10 @@
     <p xml:lang="pt-BR">Observe: o kjar inclui um ambiente de execução Java, mas não isola (sandbox) os programas que ele executa. Um arquivo JAR iniciado por meio do kjar tem permissão de leitura e escrita na sua pasta pessoal (Home) e acesso à rede, exatamente como ocorreria com uma instalação Java padrão no sistema. Execute apenas arquivos JAR em que você confia.</p>
     <p xml:lang="ru">Обратите внимание: kjar содержит среду выполнения Java, но не изолирует запускаемые программы. Файл JAR, запущенный через kjar, имеет доступ на чтение и запись к домашней папке и доступ к сети — точно так же, как при общесистемной установке Java. Запускайте только те файлы JAR, которым доверяете.</p>
     <p xml:lang="sl">Opozorilo: kjar vključuje izvedbeno okolje Java, vendar programov, ki jih izvaja, ne omejuje v varnem okolju (t. i. »peskovniku«). Datoteka JAR, zagnana prek orodja kjar, ima pravice za branje in pisanje v vaši domači mapi ter dostop do omrežja – povsem enako, kot če bi bila zagnana v sistemski namestitvi okolja Java. Zaganjajte le tiste datoteke JAR, ki jim zaupate.</p>
+    <p xml:lang="sr">Напомена: kjar садржи јаванско извршно окружење, али програме које покреће не извршава у изолованом окружењу. ЈАР покренут кроз kjar има приступ за читање и писање у вашој домаћој фасцикли и приступ мрежи, тачно као под системском инсталацијом јаве. Покрећите само ЈАР фајлове којима верујете.</p>
+    <p xml:lang="sr-Latn">Napomena: kjar sadrži javansko izvršno okruženje, ali programe koje pokreće ne izvršava u izolovanom okruženju. JAR pokrenut kroz kjar ima pristup za čitanje i pisanje u vašoj domaćoj fascikli i pristup mreži, tačno kao pod sistemskom instalacijom Jave. Pokrećite samo JAR fajlove kojima verujete.</p>
+    <p xml:lang="sr-ijekavian">Напомена: kjar садржи јаванско извршно окружење, али програме које покреће не извршава у изолованом окружењу. ЈАР покренут кроз kjar има приступ за читање и писање у вашој домаћој фасцикли и приступ мрежи, тачно као под системском инсталацијом јаве. Покрећите само ЈАР фајлове којима вјерујете.</p>
+    <p xml:lang="sr-ijekavianlatin">Napomena: kjar sadrži javansko izvršno okruženje, ali programe koje pokreće ne izvršava u izolovanom okruženju. JAR pokrenut kroz kjar ima pristup za čitanje i pisanje u vašoj domaćoj fascikli i pristup mreži, tačno kao pod sistemskom instalacijom Jave. Pokrećite samo JAR fajlove kojima vjerujete.</p>
     <p xml:lang="tr">Lütfen unutmayın: kjar bir Java çalışma zamanı paketi sunar; ancak çalıştırdığı programları korumalı alana almaz. KJar aracılığıyla başlatılan bir JAR, tıpkı sistem genelindeki Java kurulumunda olduğu gibi, ana klasörünüze okuma ve yazma erişimine ve ağa erişime sahiptir. Yalnızca güvendiğiniz JAR dosyalarını çalıştırın.</p>
     <p xml:lang="uk">Зверніть увагу: kjar містить середовище виконання Java, проте не ізолює (не створює «пісочницю») програми, які в ньому запускаються. Файл JAR, запущений через kjar, має доступ до читання та запису у вашому домашньому каталозі, а також доступ до мережі — так само, як це було б у випадку із загальносистемним встановленням Java. Запускайте лише ті файли JAR, яким ви довіряєте.</p>
     <p xml:lang="uz">Eʼtibor bering: kjar Java işçi muhitini öz içiga oladi, lekin u işga tuşiradigan dasturlarni izolyatsiya (sandbox) qilmaydi. kjar orqali işga tuşirilgan JAR fayli xuddi tizim böyiça örnatilgan Java kabi Uy jildingizga öqiş/yoziş va tarmoqqa kiriş huquqiga ega böladi. Faqat özingiz işongan JAR fayllarini işga tuşiring.</p>
