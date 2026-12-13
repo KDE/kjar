@@ -1,0 +1,225 @@
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: kjar\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-28 01:12+0000\n"
+"PO-Revision-Date: 2026-12-12 09:30+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
+"Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
+"Language: sr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Accelerator-Marker: &\n"
+"X-Text-Markup: kde4\n"
+"X-Environment: kde\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Немања Хиршл"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "nemhirsl@gmail.com"
+
+#: src/kjarapp.cpp:48
+#, kde-format
+msgid "%1 does not exist or cannot be accessed."
+msgstr "Фајл %1 не постоји или не могу да му приступим."
+
+#: src/kjarapp.cpp:54 src/main.cpp:338
+#, kde-format
+msgid "Failed to launch %1."
+msgstr "Не могу да покренем %1."
+
+#: src/kjarapp.cpp:69
+#, kde-format
+msgid "Could not create %1."
+msgstr "Не могу да направим фасциклу %1."
+
+#: src/kjarapp.cpp:116
+#, kde-format
+msgid "Generated %1 wrapper in %2."
+msgid_plural "Generated %1 wrappers in %2."
+msgstr[0] "Генерисан је %1 омотач у фасцикли %2."
+msgstr[1] "Генерисана су %1 омотача у фасцикли %2."
+msgstr[2] "Генерисано је %1 омотача у фасцикли %2."
+msgstr[3] "Генерисан је један омотач у фасцикли %2."
+
+#: src/kjarapp.cpp:119
+#, kde-format
+msgid "Skipped %1 existing non-kjar file."
+msgid_plural "Skipped %1 existing non-kjar files."
+msgstr[0] "Прескочен је %1 постојећи фајл који није направио kjar."
+msgstr[1] "Прескочена су %1 постојећа фајла која није направио kjar."
+msgstr[2] "Прескочено је %1 постојећих фајлова које није направио kjar."
+msgstr[3] "Прескочен је један постојећи фајл који није направио kjar."
+
+#: src/kjarapp.cpp:146
+#, kde-format
+msgid "No kjar wrappers found in %1."
+msgstr "У фасцикли %1 нису нађени омотачи програма kjar."
+
+#: src/kjarapp.cpp:149
+#, kde-format
+msgid "Removed %1 wrapper from %2."
+msgid_plural "Removed %1 wrappers from %2."
+msgstr[0] "Уклоњен је %1 омотач из фасцикле %2."
+msgstr[1] "Уклоњена су %1 омотача из фасцикле %2."
+msgstr[2] "Уклоњено је %1 омотача из фасцикле %2."
+msgstr[3] "Уклоњен је један омотач из фасцикле %2."
+
+#: src/kjarapp.cpp:152
+#, kde-format
+msgid "Could not remove %1 file."
+msgid_plural "Could not remove %1 files."
+msgstr[0] "Не могу да уклоним %1 фајл."
+msgstr[1] "Не могу да уклоним %1 фајла."
+msgstr[2] "Не могу да уклоним %1 фајлова."
+msgstr[3] "Не могу да уклоним један фајл."
+
+#: src/main.cpp:36 src/qml/Main.qml:23 src/qml/Main.qml:80
+#, kde-format
+msgid "Java Archive Runner"
+msgstr "Извођач јаванских архива"
+
+#: src/main.cpp:38
+#, kde-format
+msgid "Run Java archives with a bundled OpenJDK"
+msgstr "Покретање јаванских архива помоћу уграђеног ОпенЈДК‑а"
+
+#: src/main.cpp:40
+#, kde-format
+msgid "Copyright 2026 Hadi Chokr"
+msgstr "© 2026, Hadi Chokr"
+
+#: src/main.cpp:294
+#, kde-format
+msgid "Could not start the bundled Java runtime."
+msgstr "Не могу да покренем уграђено јаванско извршно окружење."
+
+#: src/main.cpp:306
+#, kde-format
+msgid "Java terminated abnormally."
+msgstr "Јава није нормално завршила рад."
+
+#: src/main.cpp:306
+#, kde-format
+msgid "Java exited with an error (exit code %1)."
+msgstr "Јава је завршила рад са грешком (излазни код %1)."
+
+#: src/main.cpp:308
+#, kde-format
+msgid "(output truncated, showing the last 64 KiB)"
+msgstr "(излаз је скраћен, приказано је последњих 64 KiB)"
+
+#: src/main.cpp:332
+#, kde-format
+msgid ""
+"File does not exist or cannot be accessed.\n"
+"KJar can only see your Home directory by default.\n"
+"If the file exists elsewhere, move it to your Home directory or expand "
+"KJar's permissions in System Settings."
+msgstr ""
+"Фајл не постоји или не могу да му приступим.\n"
+"KJar подразумевано види само вашу домаћу фасциклу.\n"
+"Ако је фајл негде другде, преместите га у домаћу фасциклу или проширите "
+"дозволе за KJar у Системским поставкама."
+
+#: src/qml/ErrorDialog.qml:17 src/qml/ErrorDialog.qml:20
+#: src/qml/ErrorDialog.qml:39
+#, kde-format
+msgid "Java Application Error"
+msgstr "Грешка јаванског програма"
+
+#: src/qml/ErrorDialog.qml:47
+#, kde-format
+msgid "Error details:"
+msgstr "Детаљи грешке:"
+
+#: src/qml/ErrorDialog.qml:76
+#, kde-format
+msgid ""
+"If this application requires external modules or libraries, place them in "
+"<b>~/.local/share/kjar/modules/</b> and try again."
+msgstr ""
+"Ако овај програм захтева спољне модуле или библиотеке, ставите их у <b>~/."
+"local/share/kjar/modules/</b> и покушајте поново."
+
+#: src/qml/ErrorDialog.qml:81
+#, kde-format
+msgid "Close"
+msgstr "Затвори"
+
+#: src/qml/Main.qml:48
+#, kde-format
+msgid "Available JDK Tools"
+msgstr "Доступне ЈДК алатке"
+
+#: src/qml/Main.qml:85
+#, kde-format
+msgid "Run JAR"
+msgstr "Покрени ЈАР"
+
+#: src/qml/Main.qml:91
+#, kde-format
+msgid "Advanced"
+msgstr "Напредно"
+
+#: src/qml/Main.qml:94
+#, kde-format
+msgid "Show Available Tools"
+msgstr "Прикажи доступне алатке"
+
+#: src/qml/Main.qml:100
+#, kde-format
+msgid "Generate Wrappers"
+msgstr "Генериши омотаче"
+
+#: src/qml/Main.qml:109
+#, kde-format
+msgid "Remove Wrappers"
+msgstr "Уклони омотаче"
+
+#: src/qml/Main.qml:118
+#, kde-format
+msgid "Open Modules Folder"
+msgstr "Отвори фасциклу модула"
+
+#: src/qml/Main.qml:125
+#, kde-format
+msgid "About"
+msgstr "О програму"
+
+#: src/qml/Main.qml:155
+#, kde-format
+msgid "Run a JAR File"
+msgstr "Покретање ЈАР фајла"
+
+#: src/qml/Main.qml:162
+#, kde-format
+msgid ""
+"Select a Java archive (.jar) to run it with the bundled OpenJDK runtime."
+msgstr ""
+"Изаберите јаванску архиву (.jar) да бисте је покренули у уграђеном извршном "
+"окружењу ОпенЈДК‑а."
+
+#: src/qml/Main.qml:170
+#, kde-format
+msgid "Select JAR File…"
+msgstr "Изабери ЈАР фајл…"
+
+#: src/qml/Main.qml:185
+#, kde-format
+msgid "Select JAR File"
+msgstr "Избор ЈАР фајла"
+
+#: src/qml/Main.qml:186
+#, kde-format
+msgid "Java archives (*.jar)"
+msgstr "Јаванске архиве (*.jar)"
