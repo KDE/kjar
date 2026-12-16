@@ -21,6 +21,7 @@
   <name xml:lang="tr">Java Arşivi Çalıştırıcısı</name>
   <name xml:lang="uk">Засіб запуску архівів Java</name>
   <name xml:lang="uz">Java arxivlarini işga tuşirgiç</name>
+  <name xml:lang="zh-TW">Java 封存檔執行器</name>
   <summary>Run JAR files with a bundled OpenJDK</summary>
   <summary xml:lang="ar">شغل ملفات JAR باستخدام OpenJDK المضمن</summary>
   <summary xml:lang="ca">Executa fitxers JAR amb un OpenJDK empaquetat</summary>
@@ -39,6 +40,7 @@
   <summary xml:lang="tr">Java arşivlerini, birlikte sunulan bir OpenJDK ile çalıştırın</summary>
   <summary xml:lang="uk">Запуск файлів JAR за допомогою вбудованого OpenJDK</summary>
   <summary xml:lang="uz">Içki OpenJDK bilan JAR fayllarini işga tuşiriş</summary>
+  <summary xml:lang="zh-TW">用內含的 OpenJDK 執行 JAR 檔案</summary>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-2.0-only OR GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL</project_license>
   <project_group>KDE</project_group>
@@ -73,6 +75,7 @@
     <p xml:lang="tr">KJar, Java arşivlerini, beraberinde gelen bir OpenJDK çalışma ortamını kullanarak çalıştırır; JAR dosyalarını açmak ve hataları incelemek içinse bir Kirigami arayüzü sunar. JavaFX dahil olup, kullanıcı dizinine ek modüller de eklenebilir.</p>
     <p xml:lang="uk">kjar запускає архіви Java, використовуючи вбудоване середовище виконання OpenJDK; програма має інтерфейс Kirigami для відкриття файлів JAR і перегляду відомостей про помилки. JavaFX входить до складу пакунка, а додаткові модулі можна розмістити у каталозі користувача.</p>
     <p xml:lang="uz">kjar JAR fayllarini oçiş va xatoliklarni tekşiriş uçun Kirigami interfeysi bilan içki OpenJDK muhiti orqali Java arxivlarini işga tuşiradi. JavaFX tarkibiga kiritilgan bölib, qöşimça modullarni foydalanuvçi katalogiga joylaştiriş mumkin.</p>
+    <p xml:lang="zh-TW">kjar 利用包含於其中的 OpenJDK 執行環境來執行 Java 封存檔，並提供一個用 Kirigami 框架撰寫的介面來開啟 JAR 檔案內容並檢視失敗。JavaFX 也有包含於其中，有需要額外模組的話可以將它們放在一個使用者目錄中。</p>
     <p>
             It can also generate wrapper scripts so the bundled JDK tools behave like a
             system JDK on the command line.
@@ -94,6 +97,7 @@
     <p xml:lang="tr">Ayrıca, paketlenmiş JDK araçlarının komut satırında bir sistem JDK’sı gibi davranması için sarmalayıcı betikler de oluşturabilir.</p>
     <p xml:lang="uk">Програма також може створювати скрипти-обгортки, завдяки яким інструменти з комплекту JDK поводитимуться в командному рядку так само, як системний JDK.</p>
     <p xml:lang="uz">Şuningdek, u içki JDK vositalari buyruq satrida tizim JDK kabi işlaşi uçun örtma (wrapper) skriptlarini ham yarata oladi.</p>
+    <p xml:lang="zh-TW">它也支援產生封套文稿，讓內含的 JDK 工具能在命令列上當作系統 JDK 一樣使用。</p>
     <p>
             Please note: kjar bundles a Java runtime, but it does not sandbox the
             programs it runs. A JAR launched through kjar has read and write access to
@@ -117,6 +121,7 @@
     <p xml:lang="tr">Lütfen unutmayın: kjar bir Java çalışma zamanı paketi sunar; ancak çalıştırdığı programları korumalı alana almaz. KJar aracılığıyla başlatılan bir JAR, tıpkı sistem genelindeki Java kurulumunda olduğu gibi, ana klasörünüze okuma ve yazma erişimine ve ağa erişime sahiptir. Yalnızca güvendiğiniz JAR dosyalarını çalıştırın.</p>
     <p xml:lang="uk">Зверніть увагу: kjar містить середовище виконання Java, проте не ізолює (не створює «пісочницю») програми, які в ньому запускаються. Файл JAR, запущений через kjar, має доступ до читання та запису у вашому домашньому каталозі, а також доступ до мережі — так само, як це було б у випадку із загальносистемним встановленням Java. Запускайте лише ті файли JAR, яким ви довіряєте.</p>
     <p xml:lang="uz">Eʼtibor bering: kjar Java işçi muhitini öz içiga oladi, lekin u işga tuşiradigan dasturlarni izolyatsiya (sandbox) qilmaydi. kjar orqali işga tuşirilgan JAR fayli xuddi tizim böyiça örnatilgan Java kabi Uy jildingizga öqiş/yoziş va tarmoqqa kiriş huquqiga ega böladi. Faqat özingiz işongan JAR fayllarini işga tuşiring.</p>
+    <p xml:lang="zh-TW">請注意：雖然 kjar 包含了一個 Java 執行環境，但這並不是一個沙盒。透過 kjar 啟動的 JAR 依然對您的家資料夾與網路有讀寫權限，就像利用系統安裝的 Java 執行它的時候一樣。請只執行您所信任的 JAR 檔案。</p>
   </description>
   <content_rating type="oars-1.1"/>
   <url type="homepage">https://invent.kde.org/system/kjar</url>
