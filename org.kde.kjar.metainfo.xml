@@ -11,6 +11,7 @@
   <name xml:lang="fi">Java-arkistosuoritin</name>
   <name xml:lang="it">Esecutore di archivi Java</name>
   <name xml:lang="ka">Java-ის არქივის გამშვები</name>
+  <name xml:lang="lv">Java arhīvu palaidējs</name>
   <name xml:lang="nl">Java-archiefuitvoerder</name>
   <name xml:lang="pt-BR">Executador de Arquivos Java</name>
   <name xml:lang="ru">Запуск архивов Java</name>
@@ -31,6 +32,7 @@
   <summary xml:lang="fi">Suorita Java-arkistoja mukana tulevalla OpenJDK:lla</summary>
   <summary xml:lang="it">Esegui archivi Java utilizzando un OpenJDK integrato</summary>
   <summary xml:lang="ka">JAR ფაილების გაშვება თან მოყოლილი OpenJDK-ით</summary>
+  <summary xml:lang="lv">Palaist JAR datnes ar iekļauto OpenJDK</summary>
   <summary xml:lang="nl">JAR-bestanden uitvoeren met een gebundelde OpenJDK</summary>
   <summary xml:lang="pt-BR">Execute arquivos JAR com um OpenJDK integrado</summary>
   <summary xml:lang="ru">Запуск файлов JAR с помощью встроенного OpenJDK</summary>
@@ -67,6 +69,7 @@
     <p xml:lang="fi">KJar suorittaa Java-arkistoja mukana tulevalla OpenJDK-ajonaikaisympäristöllä. Siinä on JAR-tiedostojen avaamiseen ja virheiden tutkimiseen Kirigami-käyttöliittymä. JavaFX on mukana, ja lisämoduuleja voi pudottaa käyttäjän kansioon.</p>
     <p xml:lang="it">kjar esegue archivi Java utilizzando un runtime OpenJDK integrato, con un'interfaccia basata su Kirigami per aprire i file JAR e analizzare eventuali errori. JavaFX è incluso e ulteriori moduli possono essere aggiunti inserendoli in una cartella dell'utente.</p>
     <p xml:lang="ka">kjar მართავს Java არქივებს სისტემური OpenJDK-ის გამოყენებით, Kirigami ინტერფეისით JAR-ების გახსნისა და წარუმატებლობების შესამოწმებლად. JavaFX-ის ჩათვლით და დამატებითი მოდულები შეგიძლიათ, მომხმარებლის საქაღალდეში ჩაყაროთ.</p>
+    <p xml:lang="lv">kjar palaiž Java arhīvus ar iekļauto OpenJDK izpildlaiku; tam ir Kirigami saskarne JAR atvēršanai un kļūmju izpētei. JavaFX ir iekļauts, un papildu moduļus var ievietot lietotāja mapē.</p>
     <p xml:lang="nl">kjar voert Java-archieven uit met behulp van een meegeleverde OpenJDK-runtime en beschikt over een Kirigami-interface voor het openen van JAR-bestanden en het onderzoeken van fouten. JavaFX is inbegrepen en aanvullende modules kunnen in een gebruikersmap worden geplaatst.</p>
     <p xml:lang="pt-BR">O kjar executa arquivos Java (JARs) utilizando um ambiente de execução OpenJDK integrado, contando com uma interface Kirigami para abrir esses arquivos e examinar eventuais falhas. O JavaFX está incluído, e módulos adicionais podem ser adicionados a um diretório do usuário.</p>
     <p xml:lang="ru">kjar запускает архивы Java с помощью встроенной среды выполнения OpenJDK и предоставляет интерфейс Kirigami для открытия файлов JAR и разбора сбоев. В комплект входит JavaFX, а дополнительные модули можно поместить в папку пользователя.</p>
@@ -90,6 +93,7 @@
     <p xml:lang="fi">Se voi myös luoda kääröskriptejä, jotta mukana tulevat JDK-työkalut toimivat komentoriviltä kuten järjestelmän JDK.</p>
     <p xml:lang="it">Può inoltre generare script wrapper, in modo che gli strumenti del JDK incluso si comportino, da riga di comando, come un JDK di sistema.</p>
     <p xml:lang="ka">მას ასევე შეუძლია შემფუთავი სკრიპტების გენერაცია, რომ მოყოლილი JDK-ის პროგრამები სისტემური JDK-სავით მოიქცეს.</p>
+    <p xml:lang="lv">Tas var arī ģenerēt ietinējskriptus, lai iekļautie JDK rīki komandrindā darbotos kā sistēmas JDK.</p>
     <p xml:lang="nl">Het kan ook wrapper-scripts genereren, zodat de meegeleverde JDK-tools zich vanaf de opdrachtregel gedragen als een systeem-JDK.</p>
     <p xml:lang="pt-BR">Também é possível gerar wrapper scripts para que as ferramentas do JDK incluídas se comportem como um JDK do sistema na linha de comando.</p>
     <p xml:lang="ru">Также kjar может создавать сценарии-обёртки, чтобы встроенные инструменты JDK работали в командной строке как системный JDK.</p>
@@ -115,6 +119,7 @@
     <p xml:lang="fi">Huomaa: KJar sisältää Java-ajonaikaisympäristön, mutta se ei suorita ohjelmia hiekkalaatikossa. KJarilla suoritetulla JARilla on kotikansioosi luku- ja kirjoitusoikeudet ja pääsy verkkoon aivan kuten järjestelmänlaajuista Java-asennusta käytettäessä. Suorita vain JAR-tiedostoja, joihin luotat.</p>
     <p xml:lang="it">Nota bene: kjar include un runtime Java, ma non isola i programmi che esegue. Un file JAR avviato tramite kjar ha accesso in lettura e scrittura alla tua cartella Home e può accedere alla rete, esattamente come accadrebbe con un'installazione Java a livello di sistema. Esegui solo file JAR di cui ti fidi.</p>
     <p xml:lang="ka">გაითვალისწინეთ: kjar-ს მოჰყვება Java-ის შესრულების გარემო, მაგრამ ის არ ახდენს იმ პროგრამების სენდბოქსინგს, რომელსაც უშვებს. Jar ფაილს, რომელიც kjar-ითაა გაშვებული, აქვს თქვენს საწყის საქაღალდეში ჩაწერის, იქიდანვე წაკითხვის უფლება და ქსელთან წვდომა ზუსტად ისე, თითქოს ის სისტემაში დაყენებულ Java-ს იყენებთ. გაუშვით, მხოლოდ, ის JAR ფაილები, რომლებსაც ენდობით.</p>
+    <p xml:lang="lv">Lūdzu, ņemiet vērā: kjar ietver Java izpildlaiku, taču neizolē palaistās programmas smilškastē. Caur kjar palaistam JAR ir lasīšanas un rakstīšanas piekļuve jūsu mājas mapei un piekļuve tīklam — tieši tāpat kā ar sistēmas mēroga Java instalāciju. Palaidiet tikai tās JAR datnes, kurām uzticaties.</p>
     <p xml:lang="nl">Let op: kjar bevat een Java-runtime, maar de programma's die ermee worden uitgevoerd, bevinden zich niet in een sandbox. Een JAR-bestand dat via kjar wordt gestart, heeft lees- en schrijftoegang tot uw thuismap en toegang tot het netwerk – precies zoals dat het geval zou zijn bij een systeembrede Java-installatie. Voer uitsluitend JAR-bestanden uit die u vertrouwt.</p>
     <p xml:lang="pt-BR">Observe: o kjar inclui um ambiente de execução Java, mas não isola (sandbox) os programas que ele executa. Um arquivo JAR iniciado por meio do kjar tem permissão de leitura e escrita na sua pasta pessoal (Home) e acesso à rede, exatamente como ocorreria com uma instalação Java padrão no sistema. Execute apenas arquivos JAR em que você confia.</p>
     <p xml:lang="ru">Обратите внимание: kjar содержит среду выполнения Java, но не изолирует запускаемые программы. Файл JAR, запущенный через kjar, имеет доступ на чтение и запись к домашней папке и доступ к сети — точно так же, как при общесистемной установке Java. Запускайте только те файлы JAR, которым доверяете.</p>
