@@ -156,7 +156,7 @@ msgstr "Mavjud JDK vositalari"
 #: src/qml/Main.qml:85
 #, kde-format
 msgid "Run JAR"
-msgstr "JARʼni işga tuşiriş"
+msgstr "JARni işga tuşiriş"
 
 #: src/qml/Main.qml:91
 #, kde-format
